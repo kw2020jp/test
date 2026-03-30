@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テトリス</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="side-left">
+      <div class="panel">
+        <h3>HOLD</h3>
+        <canvas id="hold-canvas" width="120" height="120"></canvas>
+      </div>
+      <div class="panel">
+        <h3>SCORE</h3>
+        <div id="score">0</div>
+      </div>
+      <div class="panel">
+        <h3>LEVEL</h3>
+        <div id="level">1</div>
+      </div>
+      <div class="panel">
+        <h3>LINES</h3>
+        <div id="lines">0</div>
+      </div>
+    </div>
+
+    <div id="main-area">
+      <canvas id="game-canvas" width="300" height="600"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-content">
+          <h2 id="overlay-title"></h2>
+          <p id="overlay-message"></p>
+          <button id="overlay-btn">スタート</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="side-right">
+      <div class="panel">
+        <h3>NEXT</h3>
+        <canvas id="next-canvas" width="120" height="480"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div id="controls">
+    <p>← → : 移動 &nbsp; ↑ : 回転 &nbsp; ↓ : ソフトドロップ</p>
+    <p>Space : ハードドロップ &nbsp; C / Shift : ホールド &nbsp; P : ポーズ</p>
+  </div>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
